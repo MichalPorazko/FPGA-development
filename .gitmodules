@@ -1,0 +1,12 @@
+[submodule "Exercises/ChiselHDL_draft"]
+	path = Exercises/ChiselHDL_draft
+	url = git@github.com:MichalPorazko/ChiselHDL_draft.git
+[submodule "Exercises/Verilog_draft"]
+	path = Exercises/Verilog_draft
+	url = git@github.com:MichalPorazko/Verilog_draft.git
+[submodule "Radar_project"]
+	path = Radar_project
+	url = git@github.com:MichalPorazko/Radar_project.git
+[submodule "chisel-template"]
+	path = chisel-template
+	url = git@github.com:MichalPorazko/chisel-template.git
