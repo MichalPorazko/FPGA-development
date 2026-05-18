@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/mike/Desktop/Michal/VLSI/VSLI Lab/Projekt/test_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="bilety_manager" />
+            <top_module name="numeric_std" />
+            <top_module name="stan_automatu" />
+            <top_module name="std_logic_1164" />
+            <top_module name="test" />
+            <top_module name="textio" />
+            <top_module name="zapis_biletow" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="13" />
+   <wvobject fp_name="/test/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/reset" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/wybierz_bilet" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">wybierz_bilet</obj_property>
+      <obj_property name="ObjectShortName">wybierz_bilet</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/cancel" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">cancel</obj_property>
+      <obj_property name="ObjectShortName">cancel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/platnosc" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">platnosc</obj_property>
+      <obj_property name="ObjectShortName">platnosc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/wydrukowanie" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">wydrukowanie</obj_property>
+      <obj_property name="ObjectShortName">wydrukowanie</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dodaj" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">dodaj</obj_property>
+      <obj_property name="ObjectShortName">dodaj</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/potwierdz_ilosc" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">potwierdz_ilosc</obj_property>
+      <obj_property name="ObjectShortName">potwierdz_ilosc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/wybrany_bilet" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">wybrany_bilet</obj_property>
+      <obj_property name="ObjectShortName">wybrany_bilet</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/potwierdzenie_kwoty" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">potwierdzenie_kwoty</obj_property>
+      <obj_property name="ObjectShortName">potwierdzenie_kwoty</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/calkowita_kwota_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">calkowita_kwota_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">calkowita_kwota_out[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/stan_obecny_tb" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">stan_obecny_tb</obj_property>
+      <obj_property name="ObjectShortName">stan_obecny_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/clk_period" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">clk_period</obj_property>
+      <obj_property name="ObjectShortName">clk_period</obj_property>
+   </wvobject>
+</wave_config>
